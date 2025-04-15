@@ -1,4 +1,15 @@
+# Web Vitals metrics
+Een ieder heeft te maken met verschillende apparaten, situaties, bundels etc. Het is belankgrijk dat echter de website snel is.
+
+Een goede website voldoet onder andere aan de 'Web Vitals metrics'.
+* loading performance: largest contentful paint (LPC)
+* interactivity: interaction to next paint (INP)
+* visual stability: cumulative layout shift.
+
+Met de volgende drie testen kunnen je helpen performance te verbeteren.
 Ik heb mijn [oude middelbare school](https://www.veluwscollege.nl/walterbosch/) getest. 
+
+
 
 ## 1) lighthouse test
 
@@ -41,8 +52,20 @@ _Vermijd meerdere pagina omleidingen._
 _HTTP/2 bedient de bronnen van je pagina sneller en met minder gegevens die over de draad gaan._
 
 
-### Verschil desktop en mobile
+### verschil desktop en mobile
 Zoals te zien is de score een stuk hoger. Er zijn 2 extra passed audits. Verder zijn er maar 3 rode diagnostics, terwijl dit bij mobile een hele waslijst aan rode alleen al was. De overeenkomsten van de diagnostics zijn de 'serve images in next-gen formats', 'eliminate render-blocking resources' & 'efficiently encode images'.
 
 <img width="536" alt="Screenshot 2025-04-15 at 18 46 41" src="https://github.com/user-attachments/assets/a9975546-2019-43a5-9989-34f9a2affe64" />
+
+
+
+## PageSpeed Insights
+<img width="721" alt="Screenshot 2025-04-15 at 18 52 05" src="https://github.com/user-attachments/assets/e74e6fb0-5097-472c-984b-26025bdc92d0" />
+<img width="723" alt="Screenshot 2025-04-15 at 18 52 18" src="https://github.com/user-attachments/assets/b31d4b1d-4b01-4d85-9ddd-d5a950e75493" />
+
+Grofweg gezien zijn inderdaad de testresultaten hetzelfde. De mobile is weer een stuk lager en trager dan de dekstop versie. De pagespeed performance ligt wel iets lager nog dan de lighthouse test. Dezelfde punten kwamen verder naar voren. 
+
+
+
+## WebPageTest
 
