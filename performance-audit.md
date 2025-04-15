@@ -59,7 +59,7 @@ Zoals te zien is de score een stuk hoger. Er zijn 2 extra passed audits. Verder 
 
 
 
-## PageSpeed Insights
+## 2) PageSpeed Insights
 <img width="721" alt="Screenshot 2025-04-15 at 18 52 05" src="https://github.com/user-attachments/assets/e74e6fb0-5097-472c-984b-26025bdc92d0" />
 <img width="723" alt="Screenshot 2025-04-15 at 18 52 18" src="https://github.com/user-attachments/assets/b31d4b1d-4b01-4d85-9ddd-d5a950e75493" />
 
@@ -67,5 +67,5 @@ Grofweg gezien zijn inderdaad de testresultaten hetzelfde. De mobile is weer een
 
 
 
-## WebPageTest
-
+## 3) WebPageTest
+[Link naar de eerste Waterfall chart](https://www.webpagetest.org/result/250415_AiDc5G_E9H/1/details/#waterfall_view_step1)
