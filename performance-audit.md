@@ -69,3 +69,5 @@ Grofweg gezien zijn inderdaad de testresultaten hetzelfde. De mobile is weer een
 
 ## 3) WebPageTest
 [Link naar de eerste Waterfall chart](https://www.webpagetest.org/result/250415_AiDc5G_E9H/1/details/#waterfall_view_step1)
+
+In de grafiek lees je per onderdeel af hoelang het duurt voordat deze ingeladen is en ook wat de volgorde is (van boven naar beneden). Verder kun je ook aflezen dat er pas gerenderd wordt bij ongeveer 4.5 seconden. Het volledig inladen van de content duurt zelfs tot 11 seconden. 
